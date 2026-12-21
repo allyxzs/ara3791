@@ -1,0 +1,10 @@
+name: ara3791
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Astronomy Cycles Date Offset Calculator — adds days across astronomy cycles from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks (ARA 3791, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3791:
+    main: src/main.cr

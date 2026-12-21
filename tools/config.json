@@ -1,0 +1,33 @@
+{
+ "n": 3791,
+ "name": "Astronomy Cycles Date Offset Calculator",
+ "function": "adds days across astronomy cycles from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#c084fc",
+ "layout": "orbit",
+ "port": 37910,
+ "defaults": [
+  15.0,
+  365.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  15.0,
+  1.0,
+  8760.0,
+  52.14
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"18\" fill=\"#c084fc\"/><ellipse cx=\"60\" cy=\"60\" rx=\"50\" ry=\"20\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"6\" transform=\"rotate(-24 60 60)\"/><circle cx=\"102\" cy=\"38\" r=\"8\" fill=\"#c084fc\" opacity=\".8\"/></svg>"
+}
